@@ -1,6 +1,6 @@
-# HRMS - Hệ thống Quản lý Nhân sự
+# HRMS - Hệ thống Quản lý chấm công
 
-Hệ thống quản lý nhân sự được xây dựng bằng Angular 20, PrimeNG và Tailwind CSS.
+Hệ thống quản lý chấm công được xây dựng bằng Angular 20, PrimeNG và Tailwind CSS.
 
 **Tác giả:** Hoa Phạm
 
